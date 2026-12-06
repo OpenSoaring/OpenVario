@@ -1,7 +1,7 @@
 # Copyright (C) 2014 Unknow User <unknow@user.org>
 # Released under the MIT license (see COPYING.MIT for the terms)
 
-PR="r27.4"
+PR="r27.5"
 
 # The version is set in VERSION.inc in the repository root, not by the
 # name of this file, so a new OpenSoar test build changes SRCREV here
@@ -25,7 +25,10 @@ SRC_URI = "git://github.com/OpenSoaring/OpenSoar.git;protocol=https;branch=work;
 # v7.47.27.t08):
 # SRCREV = "2c9141d273091ade96c4d2bf9a5b0748e8a921ac"
 # OpenSoar 7.47.27.t09 (tag v7.47.27.t09):
-SRCREV = "d143b07e4ea217f70dea5c966d5291288398404c"
+# SRCREV = "d143b07e4ea217f70dea5c966d5291288398404c"
+# OpenSoar 7.47.27.t10 (the AR62xx frequency command and the
+# configuration group "OpenVario"):
+SRCREV = "c6f6c9d4db7dbb4555cf97d0f7ad074c59f962e6"
 
 
 # The 7.46 sources use boost 1.92 (build/libboost.mk); the hash is the
