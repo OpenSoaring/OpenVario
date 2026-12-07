@@ -22,8 +22,31 @@ def targets_for(cfg: Config) -> list[str]:
     return targets
 
 
+def clean_recipes(cfg: Config, machine: str) -> None:
+    """Throw away the sstate of the recipes in cfg.clean, once per machine.
+
+    bitbake reuses a recipe from the sstate cache whenever its signature is
+    unchanged, and the signature does not see everything: a kernel that moved
+    to another branch, a program whose DEPENDS gained a library, a patch
+    added to SRC_URI all change the signature, but a stale tmp/work from a
+    previous run of the same recipe can still get in the way, and a recipe
+    whose fetch or configure went wrong keeps its half-finished state.
+    cleansstate removes the recipe's work directory and its sstate entries,
+    so the next build starts it from the fetch.  It is a per-machine
+    operation because the work directories are per machine.
+    """
+    if not cfg.clean:
+        return
+    recipes = " ".join(cfg.clean)
+    proc.say(f"--- cleansstate {recipes} ({machine}) ---")
+    proc.run_in_bitbake_env(f"bitbake -c cleansstate {recipes}", cfg.repo,
+                            dry_run=cfg.dry_run,
+                            env_vars={"MACHINE": machine}, cfg=cfg)
+
+
 def build_machine(cfg: Config, machine: str) -> None:
     proc.headline(f"Building for MACHINE={machine}")
+    clean_recipes(cfg, machine)
     for target in targets_for(cfg):
         proc.say(f"--- {target} ({machine}) ---")
         proc.run_in_bitbake_env(f"bitbake {target}", cfg.repo,

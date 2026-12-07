@@ -113,6 +113,7 @@ wrapper outside the repository is meant to set:
 | `OV_MACHINES` | machines, space separated, or `all` | `ov-ch70` |
 | `OV_IMAGE` | image recipe | `openvario-image` |
 | `OV_RECOVERY` | build the recovery images as well | `y` |
+| `OV_CLEAN` | recipes to `cleansstate` before the build, space separated | none |
 | `OV_DEPLOY_DIR` | where the upgrade packages go | `<repo>/../Deploy` |
 | `OV_PUBLISH_DIR` | additional copy target, for instance a cloud folder | empty, nothing is published |
 | `OV_MIN_IMAGE_MB` | smallest plausible image; below this the build counts as failed | `10` |
