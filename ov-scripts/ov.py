@@ -43,6 +43,10 @@ def make_parser() -> argparse.ArgumentParser:
     parser.add_argument("--machines", help='machines, space separated, or "all"')
     parser.add_argument("--branch", help="branch to build")
     parser.add_argument("--image", help="image recipe to build")
+    parser.add_argument("--clean", metavar="RECIPES",
+                        help='run "bitbake -c cleansstate" on these recipes '
+                             'before the build (space separated); overrides '
+                             'OV_CLEAN')
     parser.add_argument("--no-recovery", action="store_true",
                         help="skip the two recovery images")
     parser.add_argument("--container", metavar="IMAGE",

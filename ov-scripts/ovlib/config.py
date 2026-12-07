@@ -17,6 +17,9 @@ The variables, all optional:
                     (default: ov-ch70)
     OV_IMAGE        image recipe to build (default: openvario-image)
     OV_RECOVERY     y or n, whether the two recovery images are built as well
+    OV_CLEAN        recipes to run "bitbake -c cleansstate" on before the
+                    build, space separated; for the one build after a recipe
+                    changed its sources or dependencies (default: none)
                     (default: y)
     OV_DEPLOY_DIR   directory for the upgrade packages (default: <repo>/../Deploy)
     OV_PUBLISH_DIR  directory the finished files are copied to, for instance a
@@ -98,6 +101,7 @@ class Config:
     container_args: list[str]
     dry_run: bool = False
     versions: dict[str, str] = field(default_factory=dict)
+    clean: list[str] = field(default_factory=list)
 
     # -- derived information -------------------------------------------------
 
@@ -201,6 +205,7 @@ def load(args) -> Config:
         container_args=shlex.split(os.environ.get("OV_CONTAINER_ARGS", "")),
         dry_run=bool(getattr(args, "dry_run", False)),
         versions=versions,
+        clean=_split_list(os.environ.get("OV_CLEAN", "")),
     )
 
     if machines_raw.strip().lower() == "all":
@@ -212,6 +217,8 @@ def load(args) -> Config:
         cfg.branch = args.branch
     if getattr(args, "image", None):
         cfg.image = args.image
+    if getattr(args, "clean", None):
+        cfg.clean = _split_list(args.clean)
     if getattr(args, "no_recovery", False):
         cfg.build_recovery = False
     if getattr(args, "container", None) is not None:
