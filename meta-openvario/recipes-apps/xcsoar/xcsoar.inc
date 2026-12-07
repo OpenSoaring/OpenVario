@@ -26,6 +26,7 @@ DEPENDS = "	\
 		alsa-lib \
 		libsodium \
 		sqlite3 \
+		zxing-cpp \
 		c-ares \
 		fmt \
 		dbus \
@@ -43,6 +44,7 @@ LC_LOCALE_PATH = "${datadir}/locale"
 BOOST_FILE = "boost_${@'${BOOST_VERSION}'.replace('.','_')}.tar.bz2"
 SRC_URI += " \
 	file://0007-Disable-touch-screen-auto-detection.patch \
+	file://0001-build-zxing-use-the-system-library-on-Linux.patch \
 	https://archives.boost.io/release/${BOOST_VERSION}/source/${BOOST_FILE};sha256sum=${BOOST_SHA256HASH};unpack=0 \
 "
 
@@ -65,14 +67,12 @@ EXTRA_OEMAKE = " \
 	DEBUG=n DEBUG_GLIBCXX=n \
 	ENABLE_MESA_KMS=y GLES2=y \
 	GEOTIFF=n \
-	ZXING=n \
 "
 
-# Since 7.46 a Linux build draws task QR codes with zxing-cpp, which
-# build/zxing.mk downloads and builds with a host CMake call during
-# do_compile.  That cannot work inside bitbake (no network there, and a
-# CMake call that knows nothing of the cross toolchain), so the feature
-# stays off, as in the opensoar recipe.
+# Since 7.46 a Linux build draws task QR codes with zxing-cpp.  The
+# library comes from the zxing-cpp recipe; the patch above makes
+# build/zxing.mk take it from pkg-config instead of downloading and
+# building its own copy, which bitbake could not do.
 
 do_configure() {
 	install -d ${B}/output/download
