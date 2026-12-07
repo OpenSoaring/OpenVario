@@ -1,0 +1,22 @@
+From: Uwe Augustin <Info@FlapsOnline.de>
+Subject: [PATCH] build/zxing: use the system library on Linux
+
+build/zxing.mk downloads zxing-cpp and builds it with a host CMake
+call during the normal build unless USE_THIRDPARTY_LIBS says the
+library comes from a prefix.  Inside bitbake that fails twice: there
+is no network in do_compile, and the CMake call knows nothing of the
+cross toolchain.  A Linux target now takes the library from pkg-config
+as well, which is where the Yocto sysroot provides it.
+
+Upstream-Status: Inappropriate [OpenVario uses Yocto-provided libraries]
+
+diff --git a/build/zxing.mk b/build/zxing.mk
+--- a/build/zxing.mk
++++ b/build/zxing.mk
+@@ -16,5 +16,5 @@ ifeq ($(ZXING),y)
+ TARGET_CPPFLAGS += -DHAVE_ZXING
+ 
+-ifeq ($(USE_THIRDPARTY_LIBS),y)
++ifneq ($(filter y,$(USE_THIRDPARTY_LIBS) $(TARGET_IS_LINUX)),)
+ 
+ $(eval $(call pkg-config-library,ZXING,zxing))
