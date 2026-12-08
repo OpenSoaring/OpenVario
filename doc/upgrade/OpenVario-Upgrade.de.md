@@ -6,11 +6,11 @@ der vier Wege für das eigene Gerät passt. Sie gehört zum Image selbst und
 liegt neben den Rezepten, damit sie sich mit ihnen ändert; die
 Release-Seiten verweisen hierher.
 
-Die Kurzfassung: Ein OpenVario mit Firmware 3.23 oder neuer, OpenSoar
-7.44.24 oder neuer und Internetverbindung aktualisiert sich aus OpenSoar
-heraus mit wenigen Berührungen, behält alle Daten und braucht weder PC
-noch USB-Stick. Alles Weitere in diesem Dokument ist für Geräte, die noch
-nicht so weit sind.
+Die Kurzfassung: Ein OpenVario mit Firmware 3.24 oder neuer, die
+OpenSoar 7.44.24 oder neuer mitbringt, und Internetverbindung
+aktualisiert sich aus OpenSoar heraus mit wenigen Berührungen, behält
+alle Daten und braucht weder PC noch USB-Stick. Alles Weitere in diesem
+Dokument ist für Geräte, die noch nicht so weit sind.
 
 ## Was ein Firmware-Image ist und was ein Upgrade behält
 
@@ -59,10 +59,10 @@ Touch-Kalibrierung und Display-Einstellungen sind danach neu zu machen.
 
 ## Weg 4: Update aus OpenSoar heraus über das Internet
 
-Das ist ab jetzt der normale Weg. Voraussetzung sind Firmware 3.23 oder
-neuer, OpenSoar 7.44.24 oder neuer und eine Netzverbindung: WLAN zu einem
-Hotspot (das Handy reicht) oder ein Ethernet-Kabel. Der Download hat etwa
-70 MB.
+Das ist ab jetzt der normale Weg. Voraussetzung sind Firmware 3.24 oder
+neuer, die OpenSoar 7.44.24 oder neuer mitbringt, und eine
+Netzverbindung: WLAN zu einem Hotspot (das Handy reicht) oder ein
+Ethernet-Kabel. Der Download hat etwa 70 MB.
 
 1. In OpenSoar die Konfiguration öffnen (Konfiguration > System >
    OpenVario). Das Feld „Firmware“ zeigt das Image, das auf dem Gerät

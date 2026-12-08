@@ -6,11 +6,11 @@ to do it applies to your device. It belongs to the image itself and is
 kept next to the recipes so that it changes together with them; the
 release pages link to it.
 
-The short version: an OpenVario that runs firmware 3.23 or later with
-OpenSoar 7.44.24 or later and has an internet connection updates itself
-from inside OpenSoar in a few taps, keeps all data, and needs neither a
-PC nor a USB stick. Everything else in this document is for devices that
-are not there yet.
+The short version: an OpenVario that runs firmware 3.24 or later, which
+comes with OpenSoar 7.44.24 or later, and has an internet connection
+updates itself from inside OpenSoar in a few taps, keeps all data, and
+needs neither a PC nor a USB stick. Everything else in this document is
+for devices that are not there yet.
 
 ## What a firmware image is, and what an upgrade keeps
 
@@ -57,9 +57,10 @@ touch calibration and the display settings afterwards.
 
 ## Way 4: update from inside OpenSoar, over the internet
 
-This is the normal way from now on. It needs firmware 3.23 or later,
-OpenSoar 7.44.24 or later, and a network connection: Wi-Fi to a hotspot
-(a phone will do) or an Ethernet cable. The download is about 70 MB.
+This is the normal way from now on. It needs firmware 3.24 or later,
+which comes with OpenSoar 7.44.24 or later, and a network connection:
+Wi-Fi to a hotspot (a phone will do) or an Ethernet cable. The download
+is about 70 MB.
 
 1. In OpenSoar open the configuration (Config > System > OpenVario). The
    field "Firmware" shows the image your device is running. Tap it.
