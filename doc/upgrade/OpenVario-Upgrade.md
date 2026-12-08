@@ -69,8 +69,11 @@ is about 70 MB.
 3. The next list shows the images available in the OpenSoar repository.
    Only the images for your display are shown; "Show all" lists the
    others as well. Pick the version you want and tap "Download".
-4. Back in "Upgrade firmware" the downloaded image is in the list. Select
-   it and confirm with "OK".
+4. When the download has finished, OpenSoar asks "Upgrade the firmware
+   to <image>?" in a message box titled "Upgrade firmware". Confirm with
+   "OK" and the upgrade starts at once. "Cancel" leads back to the list
+   of images on the device; the downloaded image is in it and can be
+   started later with "Select".
 5. OpenSoar closes and the upgrade script takes over the screen. It
    saves the system settings, writes partitions 1 and 2, restores the
    settings and reboots. Timers run through the confirmations on their

@@ -74,8 +74,11 @@ Ethernet-Kabel. Der Download hat etwa 70 MB.
    Images. Angezeigt werden nur die für das eigene Display; „Alle
    anzeigen“ listet auch die anderen. Gewünschte Version wählen und
    „Download“ tippen.
-4. Zurück in „Firmware aktualisieren“ steht das heruntergeladene Image
-   in der Liste. Auswählen und mit „OK“ bestätigen.
+4. Ist der Download fertig, fragt OpenSoar in einem Fenster „Firmware
+   aktualisieren“: „Firmware aktualisieren auf <Image>?“. Mit „OK“
+   beginnt das Upgrade sofort. „Abbrechen“ führt zurück zur Liste der
+   Images auf dem Gerät; dort steht das geladene Image und lässt sich
+   später mit „Auswählen“ starten.
 5. OpenSoar beendet sich, das Upgrade-Skript übernimmt den Bildschirm.
    Es sichert die Systemeinstellungen, schreibt Partition 1 und 2,
    spielt die Einstellungen zurück und startet neu. Die Abfragen laufen
