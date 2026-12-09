@@ -1,7 +1,7 @@
 # Copyright (C) 2014 Unknow User <unknow@user.org>
 # Released under the MIT license (see COPYING.MIT for the terms)
 
-PR="r27.6"
+PR="r27.7"
 
 # The version is set in VERSION.inc in the repository root, not by the
 # name of this file, so a new OpenSoar test build changes SRCREV here
@@ -9,14 +9,15 @@ PR="r27.6"
 require VERSION.inc
 PV = "${OPENSOAR_VERSION}"
 
-# This branch (work-ov) builds the development line of OpenSoar, work
-# (and work27, which stays the same until XCSoar master leaves 7.47),
-# which heads for 7.47.27.  Each test version is a single commit on top
-# of work that is kept as a tag, and the next test version is built
-# without it, so the SRCREV of a test build leaves the branch later.
-# nobranch=1 lets the fetcher take it from the tag then, which the full
-# clone also fetches.  The 7.46 line is built by work-ov26.
-SRC_URI = "git://github.com/OpenSoaring/OpenSoar.git;protocol=https;branch=work;nobranch=1 " 
+# This branch (work-ov27) builds the 7.47 line of OpenSoar, work27,
+# which is based on the released XCSoar 7.47 and heads for 7.47.27.
+# Each test version is a single commit on top of work27 that is kept as
+# a tag, and the next test version is built without it, so the SRCREV
+# of a test build leaves the branch later.  nobranch=1 lets the fetcher
+# take it from the tag then, which the full clone also fetches.  The
+# 7.46 line is built by work-ov26, the development line (work) by
+# work-ov.
+SRC_URI = "git://github.com/OpenSoaring/OpenSoar.git;protocol=https;branch=work27;nobranch=1 " 
 # OpenSoar 7.47.27.t04 (the state of 7.46.26 on the development line):
 # SRCREV = "aeeb8a91ae00436e83d1d334aa65715287bc83eb"
 # OpenSoar 7.47.27.t05 (the same state as a new test version):
@@ -30,8 +31,13 @@ SRC_URI = "git://github.com/OpenSoaring/OpenSoar.git;protocol=https;branch=work;
 # configuration group "OpenVario"):
 # SRCREV = "c6f6c9d4db7dbb4555cf97d0f7ad074c59f962e6"
 # the same test version with the service switches as check boxes
-# named after their daemons (sensord, variod):
-SRCREV = "cfcfe55bd0614f39e408095f43efb37b7511e4a9"
+# named after their daemons (sensord, variod); this commit was
+# replaced when the stack moved onto XCSoar 7.47 and is only kept in
+# the backups of the delivery opensoar-v550:
+# SRCREV = "cfcfe55bd0614f39e408095f43efb37b7511e4a9"
+# OpenSoar 7.47.27.t11 (the stack on the tag v7.47 of XCSoar, the
+# replay on XCSoar's seek engine):
+SRCREV = "b44da7feec751f73f8acccffac15dd2c21767405"
 
 
 # The 7.46 sources use boost 1.92 (build/libboost.mk); the hash is the
