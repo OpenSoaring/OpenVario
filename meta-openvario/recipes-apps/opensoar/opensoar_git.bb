@@ -37,7 +37,10 @@ SRC_URI = "git://github.com/OpenSoaring/OpenSoar.git;protocol=https;branch=work;
 # SRCREV = "cfcfe55bd0614f39e408095f43efb37b7511e4a9"
 # OpenSoar 7.48.28.t01 (the same stack as 7.47.27.t11, on the tag v7.47
 # of XCSoar):
-SRCREV = "9439663bfb65551e7c857e55d9c2cd1faf22a210"
+# SRCREV = "9439663bfb65551e7c857e55d9c2cd1faf22a210"
+# the same test version with the Android build fixed (ic_launcher.xml
+# was cut off behind a one-line comment); the image itself is the same:
+SRCREV = "be7460132dcf23fff87d57b4e2af8be06debcf93"
 
 
 # The 7.46 sources use boost 1.92 (build/libboost.mk); the hash is the
