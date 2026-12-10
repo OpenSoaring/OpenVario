@@ -43,7 +43,9 @@ SRC_URI = "git://github.com/OpenSoaring/OpenSoar.git;protocol=https;branch=work;
 # SRCREV = "be7460132dcf23fff87d57b4e2af8be06debcf93"
 # OpenSoar 7.48.28.t02, the same program with the Android
 # resources built afresh on a complete run of MakeAll.sh:
-SRCREV = "c7544e79bcd002b1e9f45501685fcba99c8ccd44"
+# SRCREV = "c7544e79bcd002b1e9f45501685fcba99c8ccd44"
+# the same test version with the CMake source lists of XCSoar 7.47:
+SRCREV = "4f9dc84c442cba424129a3792be67ede99b74119"
 
 
 # The 7.46 sources use boost 1.92 (build/libboost.mk); the hash is the
