@@ -1,7 +1,7 @@
 # Copyright (C) 2014 Unknow User <unknow@user.org>
 # Released under the MIT license (see COPYING.MIT for the terms)
 
-PR="r27.7"
+PR="r27.8"
 
 # The version is set in VERSION.inc in the repository root, not by the
 # name of this file, so a new OpenSoar test build changes SRCREV here
@@ -40,7 +40,10 @@ SRC_URI = "git://github.com/OpenSoaring/OpenSoar.git;protocol=https;branch=work2
 # SRCREV = "b44da7feec751f73f8acccffac15dd2c21767405"
 # the same test version with the Android build fixed (ic_launcher.xml
 # was cut off behind a one-line comment); the image itself is the same:
-SRCREV = "476ece46b06f929363833e63fdf9df67368baf3d"
+# SRCREV = "476ece46b06f929363833e63fdf9df67368baf3d"
+# OpenSoar 7.47.27.t12, the same program with the Android
+# resources built afresh on a complete run of MakeAll.sh:
+SRCREV = "5dbba58ec66728af4654fabbd976bd9f09a74cad"
 
 
 # The 7.46 sources use boost 1.92 (build/libboost.mk); the hash is the
