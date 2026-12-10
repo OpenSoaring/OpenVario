@@ -45,7 +45,9 @@ SRC_URI = "git://github.com/OpenSoaring/OpenSoar.git;protocol=https;branch=work2
 # resources built afresh on a complete run of MakeAll.sh:
 # SRCREV = "5dbba58ec66728af4654fabbd976bd9f09a74cad"
 # the same test version with the CMake source lists of XCSoar 7.47:
-SRCREV = "cbbac97bb7fe454f5e77e70baac5f2f5c3464efc"
+# SRCREV = "cbbac97bb7fe454f5e77e70baac5f2f5c3464efc"
+# the same test version with the news of 7.47.27:
+SRCREV = "c7e0d29ca42851a011ce95ff7d48a2406442db6b"
 
 
 # The 7.46 sources use boost 1.92 (build/libboost.mk); the hash is the
