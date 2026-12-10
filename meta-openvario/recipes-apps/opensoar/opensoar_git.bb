@@ -1,7 +1,7 @@
 # Copyright (C) 2014 Unknow User <unknow@user.org>
 # Released under the MIT license (see COPYING.MIT for the terms)
 
-PR="r26.11"
+PR="r26.12"
 
 # The version is set in VERSION.inc in the repository root, not by the
 # name of this file, so a new OpenSoar test build changes SRCREV here
@@ -43,7 +43,9 @@ SRC_URI = "git://github.com/OpenSoaring/OpenSoar.git;protocol=https;branch=work2
 # SRCREV = "65a735e2b98f5ae92a78833b2fc3bcd4a8879d0a"
 # the same test version with the service switches as check boxes
 # named after their daemons (sensord, variod):
-SRCREV = "658cbf3c78da69ec82f29dbf0d3d3d3f65655953"
+# SRCREV = "658cbf3c78da69ec82f29dbf0d3d3d3f65655953"
+# OpenSoar 7.46.26.2, the second bugfix release (tag v7.46.26.2):
+SRCREV = "81387bec800cdde861097cb49661e76bf5aaadeb"
 
 
 # The 7.46 sources use boost 1.92 (build/libboost.mk); the hash is the
