@@ -50,7 +50,10 @@ SRC_URI = "git://github.com/OpenSoaring/OpenSoar.git;protocol=https;branch=work2
 # SRCREV = "c7e0d29ca42851a011ce95ff7d48a2406442db6b"
 # the same test version with the progress bar text of 7.46.26.2 and
 # the add-on list of 7.47.27:
-SRCREV = "6d4d55f701a5b8626f6a7b198adfe51d0f9badc5"
+# SRCREV = "6d4d55f701a5b8626f6a7b198adfe51d0f9badc5"
+# the same test version with the gesture icons of the CMake build,
+# one ParseComPortNumber() and Compile-CMakeProject.cmd:
+SRCREV = "e299c20d68c3101c24018cb8c4026ca2d2e48494"
 
 
 # The 7.46 sources use boost 1.92 (build/libboost.mk); the hash is the
