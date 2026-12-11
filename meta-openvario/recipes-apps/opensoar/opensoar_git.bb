@@ -47,7 +47,9 @@ SRC_URI = "git://github.com/OpenSoaring/OpenSoar.git;protocol=https;branch=work;
 # the same test version with the CMake source lists of XCSoar 7.47:
 # SRCREV = "4f9dc84c442cba424129a3792be67ede99b74119"
 # the same test version with the news of 7.47.27:
-SRCREV = "3c99c7a56129d90d882f279e82a0529952416b92"
+# SRCREV = "3c99c7a56129d90d882f279e82a0529952416b92"
+# the same test version, now on XCSoar master instead of the tag v7.47:
+SRCREV = "826950b2bf8b5c3fd5ef25a3a8fb4c8af1d0c3b9"
 
 
 # The 7.46 sources use boost 1.92 (build/libboost.mk); the hash is the
