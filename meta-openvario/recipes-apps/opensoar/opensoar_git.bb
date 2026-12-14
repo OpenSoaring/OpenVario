@@ -52,7 +52,9 @@ SRC_URI = "git://github.com/OpenSoaring/OpenSoar.git;protocol=https;branch=work;
 # SRCREV = "826950b2bf8b5c3fd5ef25a3a8fb4c8af1d0c3b9"
 # the same test version with the gesture icons of the CMake build,
 # one ParseComPortNumber() and Compile-CMakeProject.cmd:
-SRCREV = "60108c01d28596cbaebadaf8fde9e15f29431431"
+# SRCREV = "60108c01d28596cbaebadaf8fde9e15f29431431"
+# the same test version with the AR62xx send fix of MomoRC:
+SRCREV = "8743587ab1be14aec3e878d1a4cbd792af1e1079"
 
 
 # The 7.46 sources use boost 1.92 (build/libboost.mk); the hash is the
