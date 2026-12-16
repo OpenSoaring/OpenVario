@@ -57,7 +57,9 @@ SRC_URI = "git://github.com/OpenSoaring/OpenSoar.git;protocol=https;branch=work2
 # the same test version with the AR62xx send fix of MomoRC:
 # SRCREV = "3e08f513f2d9ab40c628b50f0f2ef3b1cdb138ae"
 # the same test version reporting the host system to SteFly devices:
-SRCREV = "459cfa0e702b5a3b2efc762c8fe88703709aef1a"
+# SRCREV = "459cfa0e702b5a3b2efc762c8fe88703709aef1a"
+# the same test version, buildable for Android again:
+SRCREV = "839c81ebded2f74ab8218a6773fe9a54c1f60b09"
 
 
 # The 7.46 sources use boost 1.92 (build/libboost.mk); the hash is the
