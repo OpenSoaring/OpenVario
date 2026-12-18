@@ -66,7 +66,10 @@ SRC_URI = "git://github.com/OpenSoaring/OpenSoar.git;protocol=https;branch=work2
 # SRCREV = "26c295e61714d53e096260bb15c6fbc3e8c5d9bb"
 # the same test version reopening a USB serial port at once when its
 # reads fail (Android only, so the image itself does not change):
-SRCREV = "53a8f619a854f84433bd898121c626fb92f6c939"
+# SRCREV = "53a8f619a854f84433bd898121c626fb92f6c939"
+# the same test version reading the Windows port names as UTF-8
+# (Windows only, so the image itself does not change):
+SRCREV = "60d093ca6bf9d3db194b87883014c4bb1c6c5ece"
 
 
 # The 7.46 sources use boost 1.92 (build/libboost.mk); the hash is the
