@@ -61,7 +61,9 @@ SRC_URI = "git://github.com/OpenSoaring/OpenSoar.git;protocol=https;branch=work2
 # the same test version, buildable for Android again:
 # SRCREV = "839c81ebded2f74ab8218a6773fe9a54c1f60b09"
 # the same test version reopening a silent SteFly device:
-SRCREV = "c1a9cf535bc4768e696b336aef2175bfb4f91585"
+# SRCREV = "c1a9cf535bc4768e696b336aef2175bfb4f91585"
+# the same test version reopening a silent SteFly device after 20 s:
+SRCREV = "26c295e61714d53e096260bb15c6fbc3e8c5d9bb"
 
 
 # The 7.46 sources use boost 1.92 (build/libboost.mk); the hash is the
