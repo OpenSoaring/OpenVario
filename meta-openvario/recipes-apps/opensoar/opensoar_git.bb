@@ -69,7 +69,10 @@ SRC_URI = "git://github.com/OpenSoaring/OpenSoar.git;protocol=https;branch=work2
 # SRCREV = "53a8f619a854f84433bd898121c626fb92f6c939"
 # the same test version reading the Windows port names as UTF-8
 # (Windows only, so the image itself does not change):
-SRCREV = "60d093ca6bf9d3db194b87883014c4bb1c6c5ece"
+# SRCREV = "60d093ca6bf9d3db194b87883014c4bb1c6c5ece"
+# the same test version continuing a flight after a restart with its
+# takeoff and its IGC file:
+SRCREV = "345137c2e4af5ad493979f6a1b95cf7c8852ae35"
 
 
 # The 7.46 sources use boost 1.92 (build/libboost.mk); the hash is the
